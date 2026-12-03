@@ -38,7 +38,7 @@ def load_data(dir_name, filename, module):
 def load_raw_data(dir_name, filename):
     with open(f"{dir_name}/{filename}.txt", "r") as file:
         contents = file.read()
-        return contents
+        return contents.rstrip()
 
 
 def load_line_data(dir_name, filename):

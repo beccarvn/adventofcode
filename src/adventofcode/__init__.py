@@ -1,2 +1,3 @@
 def main() -> None:
-    print("Hello from adventofcode!")
+    from adventofcode import runner
+    runner.main()

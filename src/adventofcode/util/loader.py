@@ -27,7 +27,7 @@ def load_data(year, day, filename = None) -> None:
     else:
         # file should be in test data
         data_dir = os.getenv("TEST_DATA_PATH")
-        filepath = f"{data_dir}/{year}/{day:02d}/data/{filename}.txt"
+        filepath = f"{data_dir}/{year}/data/day{day:02d}/{filename}.txt"
     with open(filepath, "r") as file:
         data = file.read()
     return data

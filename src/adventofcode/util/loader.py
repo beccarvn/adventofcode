@@ -21,13 +21,14 @@ def load_module(year, day):
 def load_data(year, day, filename = None) -> None:
     filepath = ""
     if filename is None:
-        # use input.txt from the aoc website, which should be stored in $DATA_PATH/year/date folder
+        # use input.txt from the aoc website, which should be stored in the
+        # $DATA_PATH/year folder as dayXX_input.txt
         data_dir = os.getenv("DATA_PATH")
-        filepath = f"{data_dir}/{year}/{day:02d}/input.txt"
+        filepath = f"{data_dir}/{year}/day{day:02d}_input.txt"
     else:
         # file should be in test data
         data_dir = os.getenv("TEST_DATA_PATH")
-        filepath = f"{data_dir}/{year}/data/day{day:02d}/{filename}.txt"
+        filepath = f"{data_dir}/{year}/data/day{day:02d}_{filename}.txt"
     with open(filepath, "r") as file:
         data = file.read()
     return data

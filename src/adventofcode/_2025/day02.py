@@ -25,17 +25,9 @@ class Solution(BaseSolution):
                 id = str(idnum)
                 half = len(id) // 2
                 for chunksize in range(1, half+1):
-                    if len(id) % chunksize != 0:
-                        # can't form equal chunks of this size
-                        continue
-                    chunks = textwrap.wrap(id, chunksize)
-                    is_invalid_id = True
-                    for i in range(1, len(chunks)):
-                        if chunks[0] != chunks[i]:
-                            # not a repeating pattern
-                            is_invalid_id = False
-                            continue
-                    if is_invalid_id:
-                        sum += idnum
-                        break # prevent double-counting with a number like 1111
+                    if len(id) % chunksize == 0:
+                        chunkset = set([id[i:i+chunksize] for i in range(0, len(id), chunksize)])
+                        if len(chunkset) == 1:
+                            sum += idnum
+                            break # avoid double-counting numbers like 1111
         return sum

@@ -1,4 +1,3 @@
-import math
 from adventofcode.model.base_solution import BaseSolution
 from adventofcode.util.data_util import to_lines
 from collections import namedtuple

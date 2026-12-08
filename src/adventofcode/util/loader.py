@@ -1,7 +1,9 @@
-from adventofcode.model.base_solution import BaseSolution
-from typing import cast
 import importlib
 import os
+from typing import cast
+
+from adventofcode.model.base_solution import BaseSolution
+
 
 def initiate_module(year, day, part, data):
     module = load_module(year, day)

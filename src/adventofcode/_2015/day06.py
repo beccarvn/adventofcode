@@ -1,6 +1,7 @@
+from collections import namedtuple
+
 from adventofcode.model.base_solution import BaseSolution
 from adventofcode.util.data_util import to_lines
-from collections import namedtuple
 
 Point = namedtuple('Point', ['x', 'y'])
 

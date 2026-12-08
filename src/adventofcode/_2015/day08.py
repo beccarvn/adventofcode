@@ -1,6 +1,8 @@
+import codecs
+
 from adventofcode.model.base_solution import BaseSolution
 from adventofcode.util.data_util import to_lines
-import codecs
+
 
 class Solution(BaseSolution):
 

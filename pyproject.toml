@@ -28,3 +28,6 @@ dev = [
 
 [tool.pytest]
 addopts = ["--ignore=templates"]
+
+[tool.ruff]
+target-version = "py315"

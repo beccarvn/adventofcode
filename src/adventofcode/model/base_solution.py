@@ -4,7 +4,7 @@ class BaseSolution:
         year: int = -1,
         day: int = -1,
         part: int = 1,
-        data: str = None
+        data: str = ""
     ) -> None:
         self.year = year
         self.day = day

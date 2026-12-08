@@ -1,5 +1,5 @@
-import textwrap
 from adventofcode.model.base_solution import BaseSolution
+
 
 class Solution(BaseSolution):
 

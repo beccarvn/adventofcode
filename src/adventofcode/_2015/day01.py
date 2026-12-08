@@ -1,5 +1,6 @@
 from adventofcode.model.base_solution import BaseSolution
 
+
 class Solution(BaseSolution):
     def part1(self, input: str) -> int:
         floor = 0

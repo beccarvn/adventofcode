@@ -1,6 +1,8 @@
+from collections import namedtuple
+
 from adventofcode.model.base_solution import BaseSolution
 from adventofcode.util.data_util import to_lines
-from collections import namedtuple
+
 
 class Solution(BaseSolution):
 
@@ -25,7 +27,7 @@ class Solution(BaseSolution):
         squares = 0
         for line_idx, line in enumerate(lines):
             # find all the trees in this line
-            trees = list()
+            trees = []
             for tree_num, tree in enumerate(line):
                 if tree == "#":
                     trees.append(tree_num)
@@ -46,7 +48,7 @@ class Solution(BaseSolution):
 
     def count_offset_squares(self, lines) -> int:
         squares = 0
-        trees = list()
+        trees = []
 
         # first find all of the trees and save their locations
         for line_idx, line in enumerate(lines):

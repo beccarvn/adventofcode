@@ -1,6 +1,7 @@
-from adventofcode.model.base_solution import BaseSolution
-from adventofcode.util.data_util import to_lines
 from itertools import groupby
+
+from adventofcode.model.base_solution import BaseSolution
+
 
 class Solution(BaseSolution):
 

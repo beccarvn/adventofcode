@@ -1,5 +1,4 @@
 from adventofcode.util.test_util import run_test
-import pytest
 
 year = 2025
 day = 2
